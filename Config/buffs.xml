@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+  <!-- Auto-generated carry-capacity buff scaling. Vanilla steroids use a fixed CarryCapacity of 50, which can lower capacity on expanded backpacks. -->
+  <set xpath="//buff[@name='buffDrugSteroids']//passive_effect[@name='CarryCapacity' and @operation='base_set']/@value">180</set>
+  <set xpath="//buff[@name='god']//passive_effect[@name='CarryCapacity' and @operation='base_set']/@value">180</set>
+  <set xpath="//buff[@name='twitch_buffPackMule']//passive_effect[@name='CarryCapacity' and @operation='base_set']/@value">180</set>
+</configs>

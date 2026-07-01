@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+  <!-- Real player backpack size. The adaptive runtime layer decides how many of these slots are visible per page. -->
+  <set xpath="/entity_classes/entity_class[@name='playerMale']/effect_group/passive_effect[@name='BagSize' and @operation='base_set']/@value">180</set>
+  <set xpath="/entity_classes/entity_class[@name='playerMale']/effect_group/passive_effect[@name='CarryCapacity']/@value">62</set>
+</configs>

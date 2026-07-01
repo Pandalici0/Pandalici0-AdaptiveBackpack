@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AdaptiveBackpack>
+  <!-- Change Paging fixedPages to the number of backpack pages you want. Backpack slots, Pack Mule scaling, generated UI buttons, and Death Backpack capacity are rebuilt from this value and the detected UI grid. -->
+  <Backpack totalSlots="180" mode="auto" />
+  <DeathBackpack totalSlots="225" mode="auto" />
+  <Storage totalSlots="80" mode="fixed" />
+
+  <Vehicles mode="fixed">
+    <Vehicle name="vehicleBicycle" slots="10" />
+    <Vehicle name="vehicleMinibike" slots="30" />
+    <Vehicle name="vehicleMotorcycle" slots="40" />
+    <Vehicle name="vehicleGyrocopter" slots="50" />
+    <Vehicle name="vehicle4x4Truck" slots="90" />
+    <Vehicle name="roboticDrone" slots="18" />
+    <Vehicle name="roboticDrone1" slots="18" />
+  </Vehicles>
+
+  <Paging fixedPages="4" autoScaleBackpackSlots="true" useExistingUiPaging="true" injectIfMissing="true" logDetection="true" shiftMouseWheel="true" pageFillDisplay="count" debugLogging="false" uiTestMode="false" compatibilityMessage="true" vanillaBackpackButtonPos="auto" smxBackpackButtonPos="120,-710" smxDeathBackpackButtonPos="120,-680" />
+
+  <Detection>
+    <Window role="backpack" names="windowBackpack" />
+    <Window role="loot" names="windowLooting,windowLoot,windowContainer" />
+    <Window role="vehicle" names="windowVehicleStorage,windowVehicle" />
+  </Detection>
+</AdaptiveBackpack>

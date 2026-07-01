@@ -1,0 +1,9 @@
+Create a folder named GameRefs next to this file when you are ready to compile the DLL.
+
+Expected files:
+
+Assembly-CSharp.dll
+UnityEngine.CoreModule.dll
+0Harmony.dll
+
+Do not redistribute game DLLs. They are local build references only.

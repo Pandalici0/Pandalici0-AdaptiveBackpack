@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+  <!-- Death backpack includes 45 reserved slots for toolbelt and equipped items. -->
+  <set xpath="/lootcontainers/lootcontainer[@name='playerBackpack']/@size">9,25</set>
+
+  <!-- Vanilla fallback storage layout. Runtime rewrites these values when SMX is detected. -->
+  <set xpath="/lootcontainers/lootcontainer[@name='playerWoodWritableStorage']/@size">8,6</set>
+  <set xpath="/lootcontainers/lootcontainer[@name='playerIronWritableStorage']/@size">8,8</set>
+  <set xpath="/lootcontainers/lootcontainer[@name='playerSteelWritableStorage']/@size">8,10</set>
+
+  <!-- Vehicle storage. Keep vanilla/expected capacities instead of scaling them with the backpack. Values are columns,rows. -->
+  <set xpath="/lootcontainers/lootcontainer[@name='vehicleBicycle']/@size">10,1</set>
+  <set xpath="/lootcontainers/lootcontainer[@name='vehicleMinibike']/@size">10,3</set>
+  <set xpath="/lootcontainers/lootcontainer[@name='vehicleMotorcycle']/@size">10,4</set>
+  <set xpath="/lootcontainers/lootcontainer[@name='vehicleGyrocopter']/@size">10,5</set>
+  <set xpath="/lootcontainers/lootcontainer[@name='vehicle4x4Truck']/@size">10,9</set>
+
+  <!-- Drone storage. User target: 18 slots. -->
+  <set xpath="/lootcontainers/lootcontainer[@name='roboticDrone']/@size">9,2</set>
+</configs>

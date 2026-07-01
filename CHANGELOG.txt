@@ -1,0 +1,166 @@
+Pandalici0 Adaptive Backpack - Changelog
+
+Version 2.0.4
+
+- Fixed external UI/backpack layout detection when another mod changes the backpack grid before Adaptive Backpack loads.
+- Fixed SteelShot Backpack 12x7 detection so the inventory grid can scale from the detected 12x7 layout instead of falling back to the default 9x5 layout.
+- Detection now skips Adaptive Backpack's own add-on folder while still reading external UI and backpack mods.
+- Fixed page-aware slot lock persistence so the top-left slot on page 1 is no longer cleared by incomplete vanilla lock initialization after exit/reload.
+- Added generated buffs.xml scaling for steroids, god mode, and Twitch Pack Mule carry-capacity buffs so fixed vanilla CarryCapacity values no longer make expanded backpacks encumbered while the buff is active.
+
+Version 2.0.0
+7 Days to Die 3.0 Release
+
+This is the major 3.0 update for Pandalici0 Adaptive Backpack.
+The mod was rebuilt around the changed 3.0 inventory, XUi, storage, vehicle,
+drone, and Death Backpack behavior.
+
+
+Major 3.0 Update
+
+- Updated the mod from the 2.6 codebase to 7 Days to Die 3.0.
+- Reworked backpack paging for the 3.0 XUi changes.
+- Reworked Death Backpack handling for the 3.0 BagStorage system.
+- Reworked Move All and Take All handling for 3.0 inventory behavior.
+- Reworked vehicle and drone storage guards for the 3.0 storage UI.
+- Updated XML generation for the new XUi_InGame folder structure.
+- Updated generated XUi files from controls.xml-style support to the 3.0 templates.xml layout.
+- Updated runtime patches to work with the new 3.0 window and controller flow.
+- Cleaned the release package for Nexus by removing debug symbols and development README files.
+
+
+New Backpack Features
+
+- Added configurable backpack page count through Config/AdaptiveBackpack.xml.
+- Added automatic backpack size scaling from the detected visible UI grid.
+- Added support for 4 pages by default.
+- Added support for larger page counts, including 9 pages / 405 slots on Vanilla UI.
+- Added page-count downgrade protection.
+- Added backpack shrink migration when reducing page count.
+- Old empty backend slots are now removed after reducing page count.
+- Items from removed pages are compacted into valid slots when possible.
+- If removed-page items cannot fit, they are preserved in temporary recovery slots instead of being deleted.
+- Added optional Shift + Mouse Wheel page switching for the normal backpack.
+- Added page fill display on backpack page buttons.
+- Added page fill modes: count, percent, and off.
+
+
+Pack Mule / Carry Capacity
+
+- Added automatic Pack Mule scaling based on final backpack size.
+- Changed starting carry capacity to 35% of the final backpack size.
+- The remaining 65% unlocks through Pack Mule levels 1-5.
+- Overload penalties now scale with the configured backpack size.
+- Pack Mule level 5 removes overload penalties as intended.
+- Pack Mule inventory markers were restored for the expanded backpack.
+
+
+Death Backpack
+
+- Added Death Backpack scaling based on backpack size.
+- Added extra Death Backpack reserve space for toolbelt and equipped gear.
+- Added Death Backpack paging support.
+- Added Death Backpack hotkeys: Alt+1 through Alt+9, and Alt+0 for page 10.
+- Added improved Death Backpack recovery for backpack contents.
+- Added recovery for toolbelt items.
+- Added recovery for equipped armor.
+- Added recovery for clothing.
+- Added recovery for survival equipment / accessory slots.
+- Added improved Take All handling for Death Backpack recovery.
+- Added automatic close behavior after empty Death Backpack Take All.
+- Fixed Death Backpack only recovering the first visible page.
+- Fixed Death Backpack being limited by visible UI slot count.
+- Fixed cases where full backpacks caused equipment or toolbelt items to be lost on death.
+
+
+Vehicles, Drone, and Storage
+
+- Added vehicle storage limit handling for vanilla vehicles.
+- Supported vehicle targets:
+  - Bicycle: 10 slots
+  - Minibike: 30 slots
+  - Motorcycle: 40 slots
+  - Gyrocopter: 50 slots
+  - 4x4 Truck: 90 slots
+- Added drone storage handling with an 18-slot target.
+- Added storage box handling for wooden, iron, and steel storage boxes.
+- Improved Move All and Take All behavior for vehicles, drone, and storage boxes.
+- Improved immediate UI refresh after Move All and Take All into vehicles and storage containers.
+- Fixed vehicle overflow where vehicles accepted more items than their visible capacity.
+- Fixed item loss caused by hidden vehicle overflow slots.
+- Fixed vehicle storage slots above slot 45 not responding to Shift+Click.
+- Fixed Gyrocopter and 4x4 Truck bags remaining internally sized to 45 slots.
+- Vehicle bags now expand to their configured capacity before slot controllers are rebound.
+- Fixed drone Shift+Click transferring to the wrong destination.
+- Fixed drone storage staying active after closing the drone UI.
+- Fixed normal inventory Shift+Click being redirected into the drone after drone usage.
+- Fixed recalled or inactive drones being able to consume Shift+Click transfers.
+- Fixed drone UI refresh issues that could affect later storage/container interactions.
+
+
+Diagnostics and Support Tools
+
+- Added console command: pab status.
+- Added console command: pab selftest.
+- Added console command: pab conflicts.
+- Added console command: pab report.
+- Added command alias: adaptivebackpack.
+- Added Nexus-ready support report output.
+- Added conflict scan for common XML touchpoints.
+- Added optional UI test mode.
+- Added optional debug logging.
+- Added optional in-game compatibility message.
+- Added startup/status logging for detected UI, grid size, page count, backpack slots, Death Backpack slots, vehicle targets, and drone target.
+
+
+UI Compatibility
+
+- Vanilla UI is the main supported target for 7 Days to Die 3.0.
+- SMX / Quartz support is currently experimental until SMX is updated and tested for 3.0.
+- Project Z-style layout support is currently experimental until updated and tested for 3.0.
+- Other UI mods may work if the backpack grid can be detected, but compatibility is not guaranteed.
+
+
+Important Fixes
+
+- Fixed backpack page switching on 7 Days to Die 3.0.
+- Fixed items disappearing from hidden backpack pages during container interaction.
+- Fixed Move All only using the first visible backpack page.
+- Fixed Take All not filling later backpack pages correctly.
+- Fixed item loss during vehicle overfill scenarios.
+- Fixed drone-related Shift+Click item loss.
+- Fixed storage container hidden/extra slot behavior.
+- Fixed Death Backpack equipment recovery edge cases.
+- Fixed vehicle storage interaction issues above slot 45.
+- Fixed page-count reduction leaving invisible backend storage active.
+- Removed map marker intervention after confirming vehicle map marker behavior can be affected by migrated worlds or vanilla 3.0 behavior.
+
+
+Notes
+
+- Back up saves before testing large backpacks, overhaul packs, or custom UI setups.
+- If you change page count or UI mods, restart the game and open the backpack once so the adaptive layout can rebuild.
+- Future game updates may require additional compatibility updates.
+
+
+Post-Release Fixes
+
+- Improved backpack click-and-drag responsiveness by avoiding a full visible page rebind after every normal slot change.
+- Improved Beyond Storage 3 compatibility by avoiding heavy PlayerInventory/UI refresh work during normal backpack drag updates.
+- Further reduced backpack drag overhead by updating only the current visible page slots instead of cloning the full backpack array on each slot change.
+- Reduced Beyond Storage 3 drag overhead further by skipping unchanged visible slots and avoiding an extra Bag.SetSlots call when updating the live backpack array.
+- Added detection for patch-style UI mods that modify windowBackpack through XPath patches instead of shipping a full replacement window.
+- Added Steelshot UI detection and preserved its steelshot_backpack_stack template in the generated paged backpack grid.
+- Improved detection for patch-style backpack size add-ons such as Steelshot Backpack 12x7 by reading patched windowBackpack grid rows, columns, cell size, and stack template changes.
+- Added page-aware backpack slot locks.
+- Locked slots on page 2+ now stay tied to their absolute backpack slot instead of mirroring the same visible slot on every page.
+- Locked backpack slots are now saved to Config/Persistent/SlotLocks.dat and restored after leaving the world or restarting the game.
+- Fixed Vanilla locked slot storage mirroring page 2+ locks onto the same visible slot on page 1 and other pages.
+- Fixed page resets during internal backpack refreshes that could merge a modified item from a hidden page into page 1.
+- Fixed mod-removal/item-modification flows writing visible page stacks into the wrong backend slots.
+- Improved lock persistence after visiting Trader-related UI by storing locks from real absolute backpack slots instead of transient visible masks.
+- Added detection for other backpack-size mods that increase player BagSize or declare Backpack totalSlots before this mod loads.
+- External backpack slot targets are treated as the visible slots per page, then multiplied by this mod's configured page count.
+- Sorting the backpack now respects locked slots across all configured pages.
+- Move All from the backpack now skips page-aware locked slots across hidden pages as well.
+- Reduced overly broad backpack UI refresh work during page rebinding to improve click-and-drag responsiveness.

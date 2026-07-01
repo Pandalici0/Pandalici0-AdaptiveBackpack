@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+  <!-- Auto-generated Pack Mule scaling. 35% of the backpack starts unlocked; the remaining 65% unlocks evenly across Pack Mule levels 1-5. -->
+  <set xpath="/progression/perks/perk[@name='perkPackMule']/effect_group/passive_effect[@name='CarryCapacity' and @operation='base_add']/@value">24,47,71,94,118</set>
+</configs>

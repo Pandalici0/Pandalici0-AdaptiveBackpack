@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+  <set xpath="//window[@name='windowBackpack']/@width">651</set>
+
+  <insertAfter xpath="//window[@name='windowBackpack']/*[@name='content']">
+    <rect name="PaddyPaginatedBackpack" pos="-3,-45" depth="100">
+      <rect name="tabsHeader" pos="614,-3" visible="true">
+        <simplebutton depth="100" name="paddyPage1" pos="0,0" width="38" height="34" font_size="13" sound="[paging_click]" disabled_font_color="0,0,0,0" caption="1" />
+        <simplebutton depth="100" name="paddyPage2" pos="0,-38" width="38" height="34" font_size="13" sound="[paging_click]" disabled_font_color="0,0,0,0" caption="2" />
+        <simplebutton depth="100" name="paddyPage3" pos="0,-76" width="38" height="34" font_size="13" sound="[paging_click]" disabled_font_color="0,0,0,0" caption="3" />
+        <simplebutton depth="100" name="paddyPage4" pos="0,-114" width="38" height="34" font_size="13" sound="[paging_click]" disabled_font_color="0,0,0,0" caption="4" />
+      </rect>
+
+      <panel name="content" depth="0" disableautobackground="true">
+        <grid depth="10" name="inventory" rows="5" cols="9" pos="3,-3" cell_width="67" cell_height="67" controller="Backpack" repeat_content="true">
+          <item_stack name="0" cell_size="67" />
+        </grid>
+      </panel>
+    </rect>
+  </insertAfter>
+
+  <remove xpath="//window[@name='windowBackpack']/*[@name='content']" />
+
+  <insertAfter xpath="//window[@name='windowLooting']/*[@name='header']">
+    <rect name="PaddyLootPageButtons" pos="6,-386" width="190" height="34" depth="100" visible="true">
+      <simplebutton depth="100" name="paddyLootPage1" pos="0,0" width="30" height="30" font_size="20" sound="[paging_click]" disabled_font_color="0,0,0,0" caption="1" />
+      <simplebutton depth="100" name="paddyLootPage2" pos="34,0" width="30" height="30" font_size="20" sound="[paging_click]" disabled_font_color="0,0,0,0" caption="2" />
+      <simplebutton depth="100" name="paddyLootPage3" pos="68,0" width="30" height="30" font_size="20" sound="[paging_click]" disabled_font_color="0,0,0,0" caption="3" />
+      <simplebutton depth="100" name="paddyLootPage4" pos="102,0" width="30" height="30" font_size="20" sound="[paging_click]" disabled_font_color="0,0,0,0" caption="4" />
+      <simplebutton depth="100" name="paddyLootPage5" pos="136,0" width="30" height="30" font_size="20" sound="[paging_click]" disabled_font_color="0,0,0,0" caption="5" />
+    </rect>
+  </insertAfter>
+
+  <insertAfter xpath="//window[@name='windowBagStorage']/*[@name='header']">
+    <rect name="PaddyDeathPageButtons" pos="6,-386" width="190" height="34" depth="100" visible="true">
+      <simplebutton depth="100" name="paddyDeathPage1" pos="0,0" width="30" height="30" font_size="20" sound="[paging_click]" disabled_font_color="0,0,0,0" caption="1" />
+      <simplebutton depth="100" name="paddyDeathPage2" pos="34,0" width="30" height="30" font_size="20" sound="[paging_click]" disabled_font_color="0,0,0,0" caption="2" />
+      <simplebutton depth="100" name="paddyDeathPage3" pos="68,0" width="30" height="30" font_size="20" sound="[paging_click]" disabled_font_color="0,0,0,0" caption="3" />
+      <simplebutton depth="100" name="paddyDeathPage4" pos="102,0" width="30" height="30" font_size="20" sound="[paging_click]" disabled_font_color="0,0,0,0" caption="4" />
+      <simplebutton depth="100" name="paddyDeathPage5" pos="136,0" width="30" height="30" font_size="20" sound="[paging_click]" disabled_font_color="0,0,0,0" caption="5" />
+    </rect>
+  </insertAfter>
+</configs>
+

@@ -1,0 +1,23 @@
+Copyright (c) pandalici0.
+
+All rights reserved unless explicit permission is granted by the author.
+
+You may:
+- Download and use this mod for personal gameplay.
+- Share links to the official download or repository page.
+- Create private local edits for personal use.
+- Report bugs, suggest improvements, and submit compatibility information.
+
+You may not, without explicit permission from the author:
+- Reupload this mod or modified versions to other websites.
+- Redistribute the DLL, source code, generated files, or packaged releases.
+- Sell this mod or include it in paid mod packs.
+- Claim this work as your own.
+- Use assets, code, or compatibility work from this project in another public mod.
+
+This project includes compatibility handling for external UI mods where permission
+has been granted or where only layout values are detected from an installed mod.
+External mod assets remain owned by their respective authors.
+
+7 Days to Die is owned by The Fun Pimps. This mod is an unofficial fan project
+and is not affiliated with or endorsed by The Fun Pimps.

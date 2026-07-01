@@ -1,0 +1,34 @@
+# Build output
+bin/
+obj/
+*.pdb
+*.mdb
+*.cache
+
+# Local game/build references - do not redistribute game assemblies
+GameRefs/
+!GameRefs.README.txt
+
+# Release and packaging output
+Release/
+*.zip
+*.7z
+*.rar
+
+# Local runtime/persistent user data
+Config/Persistent/
+Config/*.bak
+Config/*.tmp
+
+# IDE/editor files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.csproj.user
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
